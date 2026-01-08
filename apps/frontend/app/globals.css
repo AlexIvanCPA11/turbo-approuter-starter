@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "@repo/ui/ui-export-to-apps";
+@import "@repo/tailwind-config/theme-shared";
+
+/*@source "../../../../packages/ui/src/*.{ts,tsx}";*/
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
